@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101b21">
+<title>Da Nang &amp; Hoi An · 26–29 December 2026</title>
+<link rel="preload" href="photos/cover.jpg" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<header>
+<button class="brand" aria-label="Vietnam trip cover" data-go="0"><svg viewBox="0 0 44 60" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M22 0v8m-7 0h14v4H15zM15 12C-6 19 6 39 17 43h10c11-4 23-24 2-31ZM17 43v3h10v-3M22 46v4m-2 1h4l1 8h-6z"/><path d="M19 12Q4 23 19 43M25 12Q40 23 25 43M22 12v31M5 23q17 6 34 0M8 34q14 4 28 0" stroke-width="1.25"/></svg>Vietnam</button>
+<div class="tools"><button id="index" class="glass"><i data-icon="grid"></i>All slides</button><button class="circle glass" id="fullscreen" aria-label="Enter full screen" title="Full screen"><i data-icon="expand"></i></button></div>
+</header>
+<main id="stage" aria-live="polite"></main>
+<footer>
+<div class="progress"><span id="counter"></span><div id="bars"></div></div>
+<div class="ctrl"><button class="circle glass" aria-label="Previous slide" id="back"><i data-icon="prev"></i></button><button class="circle glass" aria-label="Next slide" id="next"><i data-icon="next"></i></button></div>
+</footer>
+</div>
+<dialog id="modal" aria-labelledby="heading"><button aria-label="Close" class="close circle glass"><i data-icon="close"></i></button><div id="panel"></div></dialog>
+<script src="photos.js"></script><script src="plan.js"></script><script src="app.js"></script>
+</body></html>
